@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/devendra-5470/hireflow-frontend:build-14
+          image: ghcr.io/panchalnik/hireflow-frontend:b026ea701b05cdaddbd34f6eb3bbae616cf117f2
           imagePullPolicy: IfNotPresent
 
           ports:
